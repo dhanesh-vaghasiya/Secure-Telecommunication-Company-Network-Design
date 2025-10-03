@@ -19,8 +19,7 @@ Here are some of the key decisions and features I implemented:
 * **Security First:** Security was the top priority.
     *  I placed a **Cisco ASA Firewall** at the edge to manage traffic between the internal network, the internet, and a dedicated DMZ for the company's servers.  The DMZ hosts the internally hosted ERP system, Email server, and File server.
     *  On the switches, I enabled **STP PortFast** on access ports for faster device connectivity and **BPDU Guard** to prevent unauthorized switches from being added to the network.
-    *  I wrote a standard **ACL to lock down SSH access**, so only the ICT department can manage devices remotely.
-
+    
 * **Building for Reliability and Speed:**
     *  I segmented the network using **VLANs** to keep traffic for LAN (VLAN 50), WLAN (VLAN 60), and Voice (VLAN 101) separate. This improves both security and performance.
     *  To boost performance and add redundancy between my switches, I configured **LACP EtherChannel**, which bundles multiple links into one logical connection.
